@@ -1,0 +1,4 @@
+# Configuration Netlify
+[build]
+  publish = "."
+  functions = "netlify/functions"
